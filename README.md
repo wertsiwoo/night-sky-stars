@@ -2,7 +2,10 @@
 
 Faint stars on a transparent background, for a home screen widget.
 
-## v4 (in use)
+## v5 (in use)
+The v4 dots plus fainter stars from the Tycho-2 catalogue (source below): 100,000 stars in the widest view.
+
+## v4 (earlier)
 Newly drawn dots, one pixel for most stars. Star positions, relative brightness and tint were measured from a sky photograph; no part of the photograph is included.
 
 ## v3, v2 (earlier)
