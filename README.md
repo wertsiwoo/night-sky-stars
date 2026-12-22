@@ -2,7 +2,7 @@
 
 Faint stars on a transparent background, for a home screen widget.
 
-## v7 (in use), v6 and v5 (earlier)
+## v8 (in use), v7 to v5 (earlier)
 The v4 dots plus fainter stars from the Tycho-2 catalogue (source below): 100,000 stars in the widest view.
 
 ## v4 (earlier)
