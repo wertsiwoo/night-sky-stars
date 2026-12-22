@@ -2,8 +2,8 @@
 
 Faint stars on a transparent background, for a home screen widget.
 
-## v2 (in use)
-Every dot is one real star at its catalogued position, drawn as a single pixel. Brightness order and color follow the catalog.
+## v3 (in use), v2 (earlier)
+Every dot is one real star at its catalogued position, drawn as a single pixel. Brightness and color follow the catalog.
 Data: Tycho-2 catalogue (Høg et al. 2000, ESA Hipparcos mission), read from [BigSky](https://github.com/steveberardi/bigsky) as bundled in [Starplot](https://github.com/steveberardi/starplot).
 
 ## medium.png, large.png, extraLarge.png, extraWide.png (first version)
